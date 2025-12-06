@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "mcp-server"
+version = "0.1.0"
+description = "MCP Tutorial Project"
+authors = ["Trae <trae@example.com>"]
+packages = [{include = "mcp_server", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastmcp = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
